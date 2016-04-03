@@ -1,7 +1,7 @@
 Exjobb-Praktiskt wiki innehållsförteckning:
 
 
-Baskrav:
-Användarfall:
-Testfall:
-Iterationsplaner:
+1. Baskrav:
+2. Användarfall:
+3. Testfall:
+4. Iterationsplaner:
