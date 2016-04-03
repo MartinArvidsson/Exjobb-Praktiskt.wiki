@@ -1,7 +1,7 @@
 Exjobb-Praktiskt wiki innehållsförteckning:
 
 
-1. Baskrav:
-2. Användarfall:
-3. Testfall:
-4. Iterationsplaner:
+1. [Baskrav:](https://github.com/MartinArvidsson/Exjobb-Praktiskt/wiki/Baskrav)
+2. [Användarfall:](https://github.com/MartinArvidsson/Exjobb-Praktiskt/wiki/Anv%C3%A4ndarfall)
+3. [Testfall:](https://github.com/MartinArvidsson/Exjobb-Praktiskt/wiki/Testfall)
+4. [Iterationsplaner:](https://github.com/MartinArvidsson/Exjobb-Praktiskt/wiki/Iterationsplaner)
