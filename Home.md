@@ -1,1 +1,7 @@
-Welcome to the Exjobb-Praktiskt wiki!
+Exjobb-Praktiskt wiki innehållsförteckning:
+
+
+Baskrav:
+Användarfall:
+Testfall:
+Iterationsplaner:
