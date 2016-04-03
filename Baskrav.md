@@ -1,4 +1,4 @@
-Baskrav:
+#Baskrav:
 Spelet ska finnas tillgängligt att spelas på Androidtelefoner.
 Kontroller anpassade för telefoner.
 Nya bättre menyer.
