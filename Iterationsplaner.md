@@ -1,7 +1,8 @@
 ##Iteration 1/11
+Tänkte mest ut en spelidé. skickade också in min vision och fick tillbaka att den skulle kompletteras.
 
 ##Iteration 2/11
-
+Skickade in en ny vision och fick svar att den var ok och att jag kunde börja arbeta med mitt spel. Drar igång nästa vecka.
 ##Iteration 3/11
 
 ##Iteration 4/11
