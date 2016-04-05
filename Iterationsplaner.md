@@ -5,7 +5,10 @@ Tänkte mest ut en spelidé. skickade också in min vision och fick tillbaka att
 Skickade in en ny vision och fick svar att den var ok och att jag kunde börja arbeta med mitt spel. Drar igång nästa vecka.
 ##Iteration 3/11
 |Uppgift|Tidsuppskattning|Verklig tid|Status|
-| ------------- |:------:| -----:| ----------:| ------:|
+| ----- |:--------------:| ---------:| ----:|
+|Börja kolla på unity guider|6hr|||
+|Börja öva i unity|4hr|||
+
 ##Iteration 4/11
 
 ##Iteration 5/11
