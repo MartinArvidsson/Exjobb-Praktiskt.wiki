@@ -6,8 +6,9 @@ Skickade in en ny vision och fick svar att den var ok och att jag kunde börja a
 ##Iteration 3/11
 |Uppgift|Tidsuppskattning|Verklig tid|Status|
 | ----- |:--------------:| ---------:| ----:|
-|Börja kolla på unity guider|6hr|||
-|Börja öva i unity|4hr|||
+|Börja kolla på unity guider|6hr|5hr||
+|Börja öva i unity|4hr|6hr||
+|Kommentar på veckan|Känner att jag borde ha kommit längre, lite ångest tror att projektet ev. är för stort|
 
 ##Iteration 4/11
 
