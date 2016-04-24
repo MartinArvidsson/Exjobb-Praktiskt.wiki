@@ -11,9 +11,14 @@ Skickade in en ny vision och fick svar att den var ok och att jag kunde börja a
 |Kommentar på veckan|Känner att jag borde ha kommit längre, lite ångest tror att projektet ev. är för stort|
 
 ##Iteration 4/11
-
+|Uppgift|Tidsuppskattning|Verklig tid|Status|
+| ----- |:--------------:| ---------:| ----:|
 ##Iteration 5/11
-
+|Uppgift|Tidsuppskattning|Verklig tid|Status|
+| ----- |:--------------:| ---------:| ----:|
 ##Iteration 6/11
-
+|Uppgift|Tidsuppskattning|Verklig tid|Status|
+| ----- |:--------------:| ---------:| ----:|
 ##Iteration 7/11
+|Uppgift|Tidsuppskattning|Verklig tid|Status|
+| ----- |:--------------:| ---------:| ----:|
