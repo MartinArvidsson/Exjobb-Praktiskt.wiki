@@ -29,18 +29,22 @@ Skickade in en ny vision och fick svar att den var ok och att jag kunde börja a
 ##Iteration 6/11
 |Uppgift|Tidsuppskattning|Verklig tid|Status|
 | ----- |:--------------:| ---------:| ----:|
-|Låsa kamera på spelare|2hr|||
-|Placera block|5hr|||
-|"bygga väggar"|5hr|||
-|Kommentar||||
+|Låsa kamera på spelare|2hr|2hr|Efter en stunds felsökande lyckades jag montera kameran på spelarprefaben|
+|Placera block|5hr|6hr|Inte lyckats än. Har problem med hur raycast fungerar, fortsätter nästa vecka.|
+|"bygga väggar"|5hr|5hr|Precis som föregående punkt har jag problem med hur raycast fungerar, vet inte varför den startar på fel position.|
+|Kommentar|Iterationen gick inte jättebra, mycket tid gick åt till det teoretiska men mycket har gått åt att försöka förstå varför raycasten startar på fel position. Kommer arbeta vidare nästa vecka med raycast och att placera block|||
 ##Iteration 7/11
 |Uppgift|Tidsuppskattning|Verklig tid|Status|
 | ----- |:--------------:| ---------:| ----:|
-
+|Fixa raycast problemet|10hr|8hr|Lyckats att fixa raycast,kan nu placera ut block i min spelmiljö dock fyller inte spelet de tomma utrymmena, en "Quality of life" som vore bra att ha|
+|Skapa UI element(Liv m.m)|6hr|4hr|Spelaren kan se kvarvarande tid,sina liv och hur många block som har placerats ut|
+|Kunna förlora i spelet|2hr|3hr|Om spelaren förlorar alla sina liv väntar spelet 3 sekunder och startar sedan om nivån.|
+|Kommentar|Sista dagarna i veckan kom jag ganska långt. Kan förlora spelet och det startas om, har fixat in UI som visar status på spelaren/spelet. Det som är kvar i spelet är androidkontroller,vinna spelet och därmed öka svårigheten,Musik,En "riktig" startmeny, den som finns i dagsläget är enbart en knapp. Eventuellt en pausmeny samt medaljer.|||
 ##Iteration 8/11
 |Uppgift|Tidsuppskattning|Verklig tid|Status|
 | ----- |:--------------:| ---------:| ----:|
-
+|||||
+|||||
 ##Iteration 9/11
 |Uppgift|Tidsuppskattning|Verklig tid|Status|
 | ----- |:--------------:| ---------:| ----:|
