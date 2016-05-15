@@ -36,3 +36,19 @@ Skickade in en ny vision och fick svar att den var ok och att jag kunde börja a
 ##Iteration 7/11
 |Uppgift|Tidsuppskattning|Verklig tid|Status|
 | ----- |:--------------:| ---------:| ----:|
+
+##Iteration 8/11
+|Uppgift|Tidsuppskattning|Verklig tid|Status|
+| ----- |:--------------:| ---------:| ----:|
+
+##Iteration 9/11
+|Uppgift|Tidsuppskattning|Verklig tid|Status|
+| ----- |:--------------:| ---------:| ----:|
+
+##Iteration 10/11
+|Uppgift|Tidsuppskattning|Verklig tid|Status|
+| ----- |:--------------:| ---------:| ----:|
+
+##Iteration 11/11
+|Uppgift|Tidsuppskattning|Verklig tid|Status|
+| ----- |:--------------:| ---------:| ----:|
