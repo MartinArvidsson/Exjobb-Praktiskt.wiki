@@ -43,8 +43,12 @@ Skickade in en ny vision och fick svar att den var ok och att jag kunde börja a
 ##Iteration 8/11
 |Uppgift|Tidsuppskattning|Verklig tid|Status|
 | ----- |:--------------:| ---------:| ----:|
-|||||
-|||||
+|Kunna vinna i spelet|3hr|||
+|Ökande svårighetsgrad i spelet|5hr|||
+|Slumpa ut olika placering av block i banan|1hr|||
+|En ny fiende som förstör block|4hr|||
+|Kommentar|Mycket tid kommer gå åt till det teoretiska, men ska försöka fixa att man kan vinna och en ökande svårighetsgrad i spelet.|||
+
 ##Iteration 9/11
 |Uppgift|Tidsuppskattning|Verklig tid|Status|
 | ----- |:--------------:| ---------:| ----:|
