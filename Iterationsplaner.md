@@ -43,15 +43,20 @@ Skickade in en ny vision och fick svar att den var ok och att jag kunde börja a
 ##Iteration 8/11
 |Uppgift|Tidsuppskattning|Verklig tid|Status|
 | ----- |:--------------:| ---------:| ----:|
-|Kunna vinna i spelet|3hr|||
-|Ökande svårighetsgrad i spelet|5hr|||
-|Slumpa ut olika placering av block i banan|1hr|||
-|En ny fiende som förstör block|4hr|||
-|Kommentar|Mycket tid kommer gå åt till det teoretiska, men ska försöka fixa att man kan vinna och en ökande svårighetsgrad i spelet.|||
+|Kunna vinna i spelet|3hr|3hr|Klart|
+|Ökande svårighetsgrad i spelet|5hr|4hr|Klart|
+|Slumpa ut olika placering av block i banan|1hr|Skippat||
+|En ny fiende som förstör block|4hr|Skippat||
+|Kommentar|Fixat ökande svårighetsgrad, Bättre liv, Har raycast problem (igen) sen en flood fill algoritm måste jag lära mig.|||
 
 ##Iteration 9/11
 |Uppgift|Tidsuppskattning|Verklig tid|Status|
 | ----- |:--------------:| ---------:| ----:|
+|Raycast fix|5hr|||
+|Osynlig vägg|3hr|2hr|Klart|
+|Android kontroller|4hr|||
+|Startmeny|2hr|||
+|Flood Fill|10+hr|||
 
 ##Iteration 10/11
 |Uppgift|Tidsuppskattning|Verklig tid|Status|
