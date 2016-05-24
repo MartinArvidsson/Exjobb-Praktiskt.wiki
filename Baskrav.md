@@ -1,7 +1,7 @@
 ##Baskrav:
 * Spelet ska finnas tillgängligt att spelas på Androidtelefoner.
 * Kontroller anpassade för telefoner.
-* Nya bättre menyer.
+* Nya bättre menyer.:white_check_mark: (Typ)
 * Ny bättre grafik. :white_check_mark: 
 * Bättre spelfysik (ta bort att man kan stå mellan två plattor b.la. , samt att areor ska bli ifyllda automatiskt om inga fiender är inom den arean). :white_check_mark:
 * Spelet ska ha minst 6 olika banor. (typ) har ökande svårighet istället :white_check_mark:
