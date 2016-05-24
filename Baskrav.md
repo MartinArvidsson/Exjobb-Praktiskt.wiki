@@ -2,7 +2,7 @@
 * Spelet ska finnas tillgängligt att spelas på Androidtelefoner.
 * Kontroller anpassade för telefoner.
 * Nya bättre menyer.
-* Ny bättre grafik.
+* Ny bättre grafik. [x]
 * Bättre spelfysik (ta bort att man kan stå mellan två plattor b.la. , samt att areor ska bli ifyllda automatiskt om inga fiender är inom den arean).
 * Spelet ska ha minst 6 olika banor.
 * Spelet ska bli svårare desto mer man spelar (Ökande svårighet per bana).
