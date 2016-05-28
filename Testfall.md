@@ -1,3 +1,16 @@
-Allt eftersom applikationen börjar ta form kommer jag att skriva mer detaljerade testfall.
+# Manuella tester:
 
-Det som jag i dagsläget vet ska testas via manuella tester är Touchkontrollen via telefonen. Men eftersom jag inte har en prototyp av applikationen än kommer testfallen skrivas senare.
+###Startmeny
+|Tester|Kategori|Namn på test|Typ av test|Förväntat resulat|Resultat|Status|
+||Startmeny|How to play|Manuellt test|Spelaren ska kunna trycka på att se hur man spelar spelet|Spelaren tas till How To Play|:white_check_mark:|
+
+
+
+
+###Styrning
+
+
+
+###Spellogik
+
+
