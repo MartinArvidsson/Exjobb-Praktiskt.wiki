@@ -22,7 +22,7 @@
 |:------:|:----------:|:---------:|:---------------:|:------:|:----:|
 |Fiender|Fiendekollison|Manuellt test| När en fiende träffar en vägg ska den studsa tillbaka |Fienden studsar mot väggarna|:white_check_mark:|
 |Fiender|Fiendekollison|Manuellt test| När en fiende träffar en "buildingwall" ska den studsa tillbaka och spelaren ska förlora ett liv |Fienden studsar mot väggarna och spelaren förlorar liv|:white_check_mark:|
-|Spelare|Fiendekollision|Manuellt test|Genom att köra över en fiende ska spelaren förlora direkt |Spelaren dör inte och fienden kan inte längre skada spelaren|:red_circle:|
+|Spelare|Fiendekollision|Manuellt test|Genom att köra över en fiende ska spelaren förlora direkt |Spelaren dör inte och fienden kan inte längre skada spelaren då den fastnar i väggen|:red_circle:|
 |Spelare|Fillfunction|Manuellt test|När spelaren lyckats navigera från en vägg till en annan ska arean fyllas i där det inte finns fiender |Om ingen fiende finns inom området fyller planen med väggblock|:white_check_mark:|
 |Spellogik|Maxtid |Manuellt test|Om tiden tar slut ska spelaren tas tillbaka till startmenyn |Tiden tar slut och spelaren tas till startmenyn |:white_check_mark:|
 |Spellogik|Spelarliv|Manuellt test|Om spelaren förlorar alla tre liv ska banan startas om | spelaren blir av med alla tre liv och nivån startas om|:white_check_mark:|
