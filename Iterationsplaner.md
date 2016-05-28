@@ -64,9 +64,7 @@ Ska få hjälp nästa vecka.|||
 |Uppgift|Tidsuppskattning|Verklig tid|Status|
 | ----- |:--------------:| ---------:| ----:|
 |Flood fill|10hr|16hr|Klart|
-|Kommentar|Fick hjälp av Rasmus med implementationen, Då koden var relativt stökig innan spenderades
-en hel del tid åt att refakurera koden och flytta funktioner till rätt scripts. Skrev också om Raycast då det inte
-behövdes med det nya sättet som flood fill använde sig utav.||||
+|Kommentar|Fick hjälp av Rasmus med implementationen, Då koden var relativt stökig innan spenderades en hel del tid åt att refakurera koden och flytta funktioner till rätt scripts. Skrev också om Raycast då det inte behövdes med det nya sättet som flood fill använde sig utav.||||
 |Refactoring|5hr|5hr|Klart|
 |Kommentar|Fixade med kodstruktur och Namespaces, en del refakurering återstår.|||
 
