@@ -1,6 +1,8 @@
 ## Manuella tester:
 Testerna som har utförts är uteslutande manuella användartester då jag inte har spenderat tid med att försöka lära mig automatiska tester med hjälp utav unity [Unity test tools released(2013)](http://blogs.unity3d.com/2013/12/18/unity-test-tools-released/) och alla kraven har varit enkla att testa både i unity som editor och genom att skapa en .apk fil som installerats på en android telefon av modell LG G3 för att testa så att det fungerade på en telefon i verkligheten.
 
+Testerna har utförts manuellt vid nästan varje build som gjorts. Dock glömde datum att dokumenteras därför är alla datum samma då de utfördes vid den senaste fungerande versionen av applikationen
+
 ###Meny
 
 |TestID|Kategori|Namn på test|Typ av test|Förväntat resulat|Resultat|Status|
