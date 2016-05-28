@@ -12,6 +12,7 @@
 
 * När alla banor är avklarade ska man tas till startmenyn. :white_check_mark:
 * Man ska kunna bli träffad och skadad av fiender. :white_check_mark:
+*Joystick styrning :white_check_mark:  
 * Man ska kunna styra spelet genom att "Swipa" riktiningen man vill åka i. :red_circle:
 (Implementerade Joystick istället.
 * Eventuellt ska man kunna byta till "Tilt" styrning istället. :red_circle:
