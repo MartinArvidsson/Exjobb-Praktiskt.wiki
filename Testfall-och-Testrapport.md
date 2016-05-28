@@ -1,5 +1,5 @@
 #testfall
-Det som ska testas är de olika delarna utav spelet, Vad som exakt ska testas är dokumenterat i baskraven
+Det som ska testas är de olika delarna utav spelet, Vad som exakt ska testas är dokumenterat i baskraven. Varje test har ett testID som matchar vilket baskrav som testas, detta syns också dokumenterat i Baskrav
 
 
 #Testrapport
