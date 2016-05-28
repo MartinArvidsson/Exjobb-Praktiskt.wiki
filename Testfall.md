@@ -1,34 +1,34 @@
 # Manuella tester:
 
-###Startmeny
+###Meny
 
-|Kategori|Namn på test|Typ av test|Förväntat resulat|Resultat|Status|
-|:------:|:----------:|:---------:|:---------------:|:------:|:----:|
-|Startmeny|How to play|Manuellt test|Spelaren ska kunna trycka på att se hur man spelar spelet|Spelaren tas till How To Play genom att trycka på how to play texten|:white_check_mark:|
-|Startmeny|How to play|Manuellt test|Spelaren ska kunna trycka på tillbaka texten för att tas till startmenyn igen|Spelaren tas till startmenyn genom att trycka på back texten|:white_check_mark:|
-|Startmeny|How to play|Manuellt test|Spelaren ska kunna trycka på start för att starta spelet|Spelet startas när texten trycks|:white_check_mark:|
+|TestID|Kategori|Namn på test|Typ av test|Förväntat resulat|Resultat|Status|
+|:-:|:------:|:----------:|:---------:|:---------------:|:------:|:----:|
+|M1|Meny|How to play|Manuellt test|Spelaren ska kunna trycka på att se hur man spelar spelet|Spelaren tas till How To Play genom att trycka på how to play texten|:white_check_mark:|
+|M2|Meny|How to play|Manuellt test|Spelaren ska kunna trycka på tillbaka texten för att tas till startmenyn igen|Spelaren tas till startmenyn genom att trycka på back texten|:white_check_mark:|
+|M3|Meny|How to play|Manuellt test|Spelaren ska kunna trycka på start för att starta spelet|Spelet startas när texten trycks|:white_check_mark:|
 
 
 
 ###Styrning
-|Kategori|Namn på test|Typ av test|Förväntat resulat|Resultat|Status|
-|:------:|:----------:|:---------:|:---------------:|:------:|:----:|
-|Styrning|Touch pad|Manuellt test|Genom att röra touchpaden åt olika håll ska spelaren åka åt det hållet|Spelaren föjer riktingen på touchpaden|:white_check_mark:|
-|Spelplan|Movement|Manuellt test|Spelaren ska inte kunna åka utanför de gråa väggblocken. |Genom att styra ut utanför blocken stannar spelaren vid kanten.|:white_check_mark:|
-|Spelare|Hastighet|Manuellt test|Spelaren ska stanna när spelaren släpper touchpaden|Genom att röra sig och sedan lyfta fingret ifrån touchpaden stannar spelaren då touchpaden återgår till standardläget|:white_check_mark:|
+|TestID|Kategori|Namn på test|Typ av test|Förväntat resulat|Resultat|Status|
+|:-:|:------:|:----------:|:---------:|:---------------:|:------:|:----:|
+|S1|Styrning|Touch pad|Manuellt test|Genom att röra touchpaden åt olika håll ska spelaren åka åt det hållet|Spelaren föjer riktingen på touchpaden|:white_check_mark:|
+|S2|Spelplan|Movement|Manuellt test|Spelaren ska inte kunna åka utanför de gråa väggblocken. |Genom att styra ut utanför blocken stannar spelaren vid kanten.|:white_check_mark:|
+|S3|Spelare|Hastighet|Manuellt test|Spelaren ska stanna när spelaren släpper touchpaden|Genom att röra sig och sedan lyfta fingret ifrån touchpaden stannar spelaren då touchpaden återgår till standardläget|:white_check_mark:|
 
 ###Spellogik
-|Kategori|Namn på test|Typ av test|Förväntat resulat|Resultat|Status|
-|:------:|:----------:|:---------:|:---------------:|:------:|:----:|
-|Fiender|Fiendekollison|Manuellt test| När en fiende träffar en vägg ska den studsa tillbaka |Fienden studsar mot väggarna|:white_check_mark:|
-|Fiender|Fiendekollison|Manuellt test| När en fiende träffar en "buildingwall" ska den studsa tillbaka och spelaren ska förlora ett liv |Fienden studsar mot väggarna och spelaren förlorar liv|:white_check_mark:|
-|Spelare|Fiendekollision|Manuellt test|Genom att köra över en fiende ska spelaren förlora direkt |Spelaren dör inte och fienden kan inte längre skada spelaren då den fastnar i väggen|:red_circle:|
-|Spelare|Fillfunction|Manuellt test|När spelaren lyckats navigera från en vägg till en annan ska arean fyllas i där det inte finns fiender |Om ingen fiende finns inom området fyller planen med väggblock|:white_check_mark:|
-|Spellogik|Maxtid |Manuellt test|Om tiden tar slut ska spelaren tas tillbaka till startmenyn |Tiden tar slut och spelaren tas till startmenyn |:white_check_mark:|
-|Spellogik|Spelarliv|Manuellt test|Om spelaren förlorar alla tre liv ska banan startas om | spelaren blir av med alla tre liv och nivån startas om|:white_check_mark:|
-|Spellogik|Totala försök|Manuellt test|Om spelaren förlorar alla tre liv  tre gånger ska man tas till startmenyn| spelaren blir av med alla tre liv tre gånger och man tas till startmenyn|:white_check_mark:|
-|Spellogik|Vinna banan |Manuellt test|Om spelaren fyller tillräckligt med block ska nästa nivå med fler fiender och högre antal block att fyllas startas|Nästa bana startas och svårighetsgraden ökar |:white_check_mark:|
-|Spellogik|Poängblock |Manuellt test|Spelaren ska inte kunna åka över samma block flera gånger och få score|Varje block ger poäng max 1 gång per nivå |:white_check_mark:|
+|TestID|Kategori|Namn på test|Typ av test|Förväntat resulat|Resultat|Status|
+|:-:|:------:|:----------:|:---------:|:---------------:|:------:|:----:|
+|SL1|Fiender|Fiendekollison|Manuellt test| När en fiende träffar en vägg ska den studsa tillbaka |Fienden studsar mot väggarna|:white_check_mark:|
+|SL2|Fiender|Fiendekollison|Manuellt test| När en fiende träffar en "buildingwall" ska den studsa tillbaka och spelaren ska förlora ett liv |Fienden studsar mot väggarna och spelaren förlorar liv|:white_check_mark:|
+|SL3|Spelare|Fiendekollision|Manuellt test|Genom att köra över en fiende ska spelaren förlora direkt |Spelaren dör inte och fienden kan inte längre skada spelaren då den fastnar i väggen|:red_circle:|
+|SL4|Spelare|Fillfunction|Manuellt test|När spelaren lyckats navigera från en vägg till en annan ska arean fyllas i där det inte finns fiender |Om ingen fiende finns inom området fyller planen med väggblock|:white_check_mark:|
+|SL5|Spellogik|Maxtid |Manuellt test|Om tiden tar slut ska spelaren tas tillbaka till startmenyn |Tiden tar slut och spelaren tas till startmenyn |:white_check_mark:|
+|SL6|Spellogik|Spelarliv|Manuellt test|Om spelaren förlorar alla tre liv ska banan startas om | spelaren blir av med alla tre liv och nivån startas om|:white_check_mark:|
+|SL7|Spellogik|Totala försök|Manuellt test|Om spelaren förlorar alla tre liv  tre gånger ska man tas till startmenyn| spelaren blir av med alla tre liv tre gånger och man tas till startmenyn|:white_check_mark:|
+|SL8|Spellogik|Vinna banan |Manuellt test|Om spelaren fyller tillräckligt med block ska nästa nivå med fler fiender och högre antal block att fyllas startas|Nästa bana startas och svårighetsgraden ökar |:white_check_mark:|
+|SL9|Spellogik|Poängblock |Manuellt test|Spelaren ska inte kunna åka över samma block flera gånger och få score|Varje block ger poäng max 1 gång per nivå |:white_check_mark:|
 
 
 
