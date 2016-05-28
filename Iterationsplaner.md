@@ -52,16 +52,27 @@ Skickade in en ny vision och fick svar att den var ok och att jag kunde börja a
 ##Iteration 9/11
 |Uppgift|Tidsuppskattning|Verklig tid|Status|
 | ----- |:--------------:| ---------:| ----:|
-|Raycast fix|5hr|||
+|Raycast fix|5hr|3hr|Klart|
 |Osynlig vägg|3hr|2hr|Klart|
-|Android kontroller|4hr|||
-|Startmeny|2hr|||
-|Flood Fill|10+hr|||
+|Android kontroller|4hr|2hr|Klart|
+|Startmeny|2hr|3hr|Klart|
+|Flood Fill|10+hr|-|Inte implementerat|
+|Kommentar|Fixade raycast framåt. Googlat om flood fill utan större framsteg.
+Ska få hjälp nästa vecka.|||
 
 ##Iteration 10/11
 |Uppgift|Tidsuppskattning|Verklig tid|Status|
 | ----- |:--------------:| ---------:| ----:|
+|Flood fill|10hr|16hr|Klart|
+|Kommentar|Fick hjälp av Rasmus med implementationen, Då koden var relativt stökig innan spenderades
+en hel del tid åt att refakurera koden och flytta funktioner till rätt scripts. Skrev också om Raycast då det inte
+behövdes med det nya sättet som flood fill använde sig utav.||||
+|Refactoring|5hr|5hr|Klart|
+|Kommentar|Fixade med kodstruktur och Namespaces, en del refakurering återstår.|||
 
 ##Iteration 11/11
 |Uppgift|Tidsuppskattning|Verklig tid|Status|
 | ----- |:--------------:| ---------:| ----:|
+|Refactoring|5hr|||
+|Test & Dokumentation|15hr |||
+|||||
