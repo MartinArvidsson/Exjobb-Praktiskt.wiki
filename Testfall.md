@@ -14,10 +14,13 @@
 |Tester|Kategori|Namn på test|Typ av test|Förväntat resulat|Resultat|Status|
 |:----:|:------:|:----------:|:---------:|:---------------:|:------:|:----:|
 ||Styrning|Touch pad|Manuellt test|Genom att röra touchpaden åt olika håll ska spelaren åka åt det hållet|Spelaren föjer riktingen på touchpaden|:white_check_mark:|
-||Styrning|Movement|Manuellt test|Spelaren ska inte kunna åka utanför de gråa väggblocken. |Genom att styra ut utanför blocken stannar spelaren vid kanten.|:white_check_mark:|
-||Styrning|Hastighet|Manuellt test|Spelaren ska stanna när spelaren släpper touchpaden|Genom att röra sig och sedan lyfta fingret ifrån touchpaden stannar spelaren då touchpaden återgår till standardläget|:white_check_mark:|
+||Spelplan|Movement|Manuellt test|Spelaren ska inte kunna åka utanför de gråa väggblocken. |Genom att styra ut utanför blocken stannar spelaren vid kanten.|:white_check_mark:|
+||Spelarobjekt|Hastighet|Manuellt test|Spelaren ska stanna när spelaren släpper touchpaden|Genom att röra sig och sedan lyfta fingret ifrån touchpaden stannar spelaren då touchpaden återgår till standardläget|:white_check_mark:|
 
 ###Spellogik
 |Tester|Kategori|Namn på test|Typ av test|Förväntat resulat|Resultat|Status|
 |:----:|:------:|:----------:|:---------:|:---------------:|:------:|:----:|
+||Styrning|Touch pad|Manuellt test|Genom att röra touchpaden åt olika håll ska spelaren åka åt det hållet|Spelaren föjer riktingen på touchpaden|:white_check_mark:|
+||Styrning|Touch pad|Manuellt test|Genom att röra touchpaden åt olika håll ska spelaren åka åt det hållet|Spelaren föjer riktingen på touchpaden|:white_check_mark:|
+||Styrning|Touch pad|Manuellt test|Genom att röra touchpaden åt olika håll ska spelaren åka åt det hållet|Spelaren föjer riktingen på touchpaden|:white_check_mark:|
 
