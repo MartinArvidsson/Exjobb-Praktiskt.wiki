@@ -6,3 +6,4 @@ Exjobb-Praktiskt wiki innehållsförteckning:
 3. [Testfall:](https://github.com/MartinArvidsson/Exjobb-Praktiskt/wiki/Testfall-och-Testrapport)
 4. [Iterationsplaner:](https://github.com/MartinArvidsson/Exjobb-Praktiskt/wiki/Iterationsplaner)
 5. [Teknisk dokumentation:](https://github.com/MartinArvidsson/Exjobb-Praktiskt/wiki/Teknisk-Dokumentation)
+6. [Installationsguide:](https://github.com/MartinArvidsson/Exjobb-Praktiskt/wiki/Installationsguide)
