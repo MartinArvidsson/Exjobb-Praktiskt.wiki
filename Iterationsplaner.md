@@ -71,6 +71,6 @@ Ska få hjälp nästa vecka.|||
 ##Iteration 11/11
 |Uppgift|Tidsuppskattning|Verklig tid|Status|
 | ----- |:--------------:| ---------:| ----:|
-|Refactoring|5hr|||
-|Test & Dokumentation|15hr |||
-|||||
+|Refactoring|5hr|4h|Klart|
+|Test & Dokumentation|15hr |10hr|Klart|
+|Kommentar|Kommenterade koden, tog bort vissa delar som inte användes längre, Medaljer och observer, samt fixa att man instantdör vid kollsion med fiende kommer att åtgärdas under sommaren då tanken är att spelet ska fortsättas utvecklas på fritiden. Överlag är jag nöjd med vad jag lyckades producera under dessa veckor. Lyckades att implementera nästan allt i mitt visionsdokument.|||
